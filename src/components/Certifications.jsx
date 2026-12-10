@@ -3,13 +3,13 @@ const certifications = [
     name: "Data Analysis Internship Certificate",
     issuer: "Cognifyz IT Solutions Pvt. Ltd.",
     category: "INTERNSHIP",
-    file: "/certificates/cognifyz-internship.pdf"
+    file: "/Sneha%20Cognifyz%20Internship.pdf"
   },
   {
     name: "Data Science & Web Development Internship Certificate",
     issuer: "Contriver",
     category: "INTERNSHIP",
-    file: "/certificates/contriver-internship.webp"
+    file: "/Contriver%20Internship%20Certificate.jpg"
   },
   {
     name: "Exploring Data",
