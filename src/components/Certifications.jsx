@@ -1,8 +1,9 @@
 const certifications = [
   {
     name: "Data Analysis Internship Certificate",
-    issuer: "Cognifyz Technologies",
-    category: "INTERNSHIP"
+    issuer: "Cognifyz IT Solutions Pvt. Ltd.",
+    category: "INTERNSHIP",
+    file: "/certificates/cognifyz-internship.pdf"
   },
   {
     name: "Data Science Internship Certificate",
@@ -43,6 +44,16 @@ function Certifications() {
             <span className="cert-category">{cert.category}</span>
             <h3>{cert.name}</h3>
             <p>{cert.issuer}</p>
+            {cert.file && (
+              <a
+                href={cert.file}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="project-link"
+              >
+                View Certificate ↗
+              </a>
+            )}
           </div>
         ))}
       </div>
