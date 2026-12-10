@@ -6,9 +6,10 @@ const certifications = [
     file: "/certificates/cognifyz-internship.pdf"
   },
   {
-    name: "Data Science Internship Certificate",
+    name: "Data Science & Web Development Internship Certificate",
     issuer: "Contriver",
-    category: "INTERNSHIP"
+    category: "INTERNSHIP",
+    file: "/certificates/contriver-internship.webp"
   },
   {
     name: "Exploring Data",
