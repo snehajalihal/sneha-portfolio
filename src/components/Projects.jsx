@@ -1,43 +1,43 @@
-
 const projects = [
   {
     number: "01",
-    title: "FarmFinance",
-    subtitle: "Farm Financial Management System",
+    title: "RetailPulse",
+    subtitle: "Sales & Profitability Analysis",
     description:
-      "A full-stack application for managing crop records, income, expenses and financial transactions. Integrated Python-based exploratory data analysis to validate records, identify missing values and calculate financial KPIs.",
-    technologies: [
-      "Python", "SQL", "Pandas", "NumPy",
-      "MySQL", "React.js", "Node.js", "Express.js"
-    ],
-    github: "https://github.com/snehajalihal/FarmFinance",
-    category: "FULL-STACK DEVELOPMENT"
+      "Analyzed 9,994 retail transactions from the Kaggle Sample Superstore dataset. Used MySQL to identify loss-making subcategories with approximately $22.4K in combined losses and examined how higher discount levels related to profitability. Built interactive Power BI dashboards for sales, profit, category and regional KPIs.",
+    technologies: ["MySQL", "Excel", "Power BI", "DAX", "Power Query"],
+    github: "https://github.com/snehajalihal",
+    category: "DATA ANALYTICS"
   },
   {
     number: "02",
-    title: "Event Management System",
-    subtitle: "Internship Project at Contriver",
+    title: "Zomato Restaurant Data Analysis",
+    subtitle: "Internship Project at Cognifyz",
     description:
-      "Developed a web-based event management application featuring user authentication, event browsing, event registration and role-based administrative functionality. Integrated SQLite and deployed the application using PythonAnywhere.",
-    technologies: [
-      "Python", "Flask", "SQLite",
-      "HTML", "CSS", "JavaScript"
-    ],
-    github: "https://github.com/snehajalihal/EventManagementSystem",
-    category: "WEB DEVELOPMENT"
+      "Performed exploratory data analysis on a Bengaluru restaurant dataset, investigating ratings, cuisines, pricing, locations and service availability. Analyzed online ordering patterns, customer engagement, reviews and table-booking trends using Python visualization and analysis libraries.",
+    technologies: ["Python", "Pandas", "NumPy", "Matplotlib", "Seaborn"],
+    github: "https://github.com/snehajalihal",
+    category: "EXPLORATORY DATA ANALYSIS"
   },
   {
     number: "03",
-    title: "AI Agent-Based Windows Scanner",
-    subtitle: "System Vulnerability & Network Scanner",
+    title: "FarmFinance",
+    subtitle: "Farm Financial Management System",
     description:
-      "Developed a hybrid intelligent system combining rule-based expert logic and machine learning to assess Windows system vulnerabilities and classify security status into Safe, Moderate and Critical levels.",
-    technologies: [
-      "Python", "PowerShell", "Nmap",
-      "React.js", "TypeScript", "FastAPI"
-    ],
-    github: "https://github.com/snehajalihal/AI_AGENT_BASED",
-    category: "AI & CYBERSECURITY"
+      "Built a full-stack application to manage farm income, expenses, crop records and transactions. Integrated MySQL with Python for data cleaning and validation, and developed crop-wise profitability analysis and monthly financial visualizations to compare income, expenses and net profit.",
+    technologies: ["React.js", "Node.js", "Express.js", "MySQL", "Python", "Pandas", "NumPy"],
+    github: "https://github.com/snehajalihal",
+    category: "FULL-STACK & FINANCIAL ANALYTICS"
+  },
+  {
+    number: "04",
+    title: "Event Management System",
+    subtitle: "Internship Project at Contriver",
+    description:
+      "Developed a web-based event management platform with event browsing, participant registration and user authentication. Integrated SQLite and implemented role-based access for administrator and participant workflows. Deployed the application using PythonAnywhere.",
+    technologies: ["Python", "Flask", "SQLite", "HTML", "CSS", "JavaScript"],
+    github: "https://github.com/snehajalihal",
+    category: "WEB DEVELOPMENT"
   }
 ];
 
@@ -45,53 +45,34 @@ function Projects() {
   return (
     <section className="section" id="projects">
       <p className="section-tag">MY RECENT WORK</p>
-
-      <h2>
-        Featured <span>Projects</span>
-      </h2>
-
+      <h2>Featured <span>Projects</span></h2>
       <p className="section-subtitle">
-        A selection of projects where I've applied my
-        technical knowledge to build practical solutions.
+        Selected projects demonstrating data analysis, business insights and application development.
       </p>
 
       <div className="projects-grid">
         {projects.map((project) => (
           <article className="project-card" key={project.number}>
-
             <div className="project-top">
-              <span className="project-number">
-                {project.number}
-              </span>
-
-              <span className="project-category">
-                {project.category}
-              </span>
+              <span className="project-number">{project.number}</span>
+              <span className="project-category">{project.category}</span>
             </div>
-
             <h3>{project.title}</h3>
-
             <h4>{project.subtitle}</h4>
-
-            <p className="project-description">
-              {project.description}
-            </p>
-
+            <p className="project-description">{project.description}</p>
             <div className="project-tech">
               {project.technologies.map((tech) => (
                 <span key={tech}>{tech}</span>
               ))}
             </div>
-
             <a
               href={project.github}
               target="_blank"
               rel="noopener noreferrer"
               className="project-link"
             >
-              View Project on GitHub ↗
+              View GitHub Profile ↗
             </a>
-
           </article>
         ))}
       </div>
