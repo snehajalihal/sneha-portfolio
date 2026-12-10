@@ -1,12 +1,15 @@
-
 const skillGroups = [
   {
-    title: "Programming Languages",
-    skills: ["Python", "SQL", "JavaScript", "TypeScript", "PowerShell"]
+    title: "Programming & Query Languages",
+    skills: ["Python", "SQL", "JavaScript", "TypeScript"]
   },
   {
-    title: "Data Analysis",
-    skills: ["Pandas", "NumPy", "Matplotlib", "EDA", "Data Cleaning"]
+    title: "Data Analysis & Visualization",
+    skills: ["Pandas", "NumPy", "Matplotlib", "Seaborn", "EDA", "Data Cleaning", "Statistical Analysis", "Trend Analysis"]
+  },
+  {
+    title: "BI & Reporting",
+    skills: ["Power BI", "DAX", "Power Query", "Microsoft Excel", "KPI Reporting", "Financial KPI Analysis"]
   },
   {
     title: "Databases",
@@ -17,12 +20,8 @@ const skillGroups = [
     skills: ["React.js", "Node.js", "Express.js", "Flask", "FastAPI"]
   },
   {
-    title: "Tools & Technologies",
-    skills: ["Git", "GitHub", "VS Code", "MySQL Workbench", "Nmap"]
-  },
-  {
-    title: "Business Analysis",
-    skills: ["Requirements Gathering", "System Analysis", "Documentation"]
+    title: "Tools & Business Analysis",
+    skills: ["Git", "GitHub", "VS Code", "MySQL Workbench", "Requirements Gathering", "System Analysis", "Documentation"]
   }
 ];
 
@@ -32,7 +31,7 @@ function Skills() {
       <p className="section-tag">WHAT I WORK WITH</p>
       <h2>Technical <span>Skills</span></h2>
       <p className="section-subtitle">
-        Technologies and tools I've worked with.
+        Tools and techniques used across my data analysis and software projects.
       </p>
 
       <div className="skills-grid">
