@@ -1,11 +1,10 @@
-
 function Hero() {
   return (
     <section className="hero" id="home">
       <div className="hero-content">
         <p className="hero-tag">
           <span className="status-dot"></span>
-          AVAILABLE FOR OPPORTUNITIES
+          OPEN TO ENTRY-LEVEL DATA ANALYST ROLES
         </p>
 
         <h1>
@@ -17,9 +16,10 @@ function Hero() {
         </h1>
 
         <p className="hero-description">
-          Computer Science Engineering graduate passionate about
-          Data Analytics, Data Science and building technology-driven
-          solutions to solve real-world problems.
+          Computer Science Engineering graduate with internship and
+          project experience in data analysis, exploratory analysis,
+          KPI reporting and interactive data visualization using
+          Python, SQL, Excel and Power BI.
         </p>
 
         <div className="hero-buttons">
@@ -45,7 +45,7 @@ function Hero() {
         <div className="hero-card">
           <div className="card-orbit">✦</div>
           <div className="hero-initials">SJ</div>
-          <p>DATA • CODE • INNOVATION</p>
+          <p>DATA • CODE • INSIGHTS</p>
         </div>
       </div>
     </section>
