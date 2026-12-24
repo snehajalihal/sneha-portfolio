@@ -4,7 +4,9 @@ const certifications = [
   { name: "Data Science for Beginners", issuer: "Board Infinity", category: "DATA SCIENCE" },
   { name: "Gen AI Certificate", issuer: "NASSCOM", category: "GENERATIVE AI" },
   { name: "Data Analytics Essentials", issuer: "Cisco Networking Academy", category: "DATA ANALYTICS" },
-  { name: "Data Analytics Job Simulation", issuer: "Deloitte", category: "JOB SIMULATION" }
+  { name: "Data Analytics Job Simulation", issuer: "Deloitte", category: "JOB SIMULATION" },
+  { name: "SQL (Intermediate)", issuer: "HackerRank", category: "SQL" },
+  { name: "Python (Basic)", issuer: "HackerRank", category: "PYTHON" }
 ];
 function Certifications() {
   return (
