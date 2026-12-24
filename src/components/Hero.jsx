@@ -11,7 +11,7 @@ function Hero() {
         </p>
         <div className="hero-buttons">
           <a href="#projects" className="btn-primary">Explore My Work →</a>
-          <a href="/resume.pdf" className="btn-secondary" target="_blank" rel="noreferrer">View Resume ↓</a>
+          <a href="https://drive.google.com/file/d/1b5qmCKNs6YhvgdI1myo8MZBvQhCDfx6c/view?usp=sharing" className="btn-secondary" target="_blank" rel="noreferrer">View Resume ↓</a>
         </div>
         <div className="hero-socials">
           <a href="https://github.com/snehajalihal" target="_blank" rel="noreferrer">GitHub ↗</a>
