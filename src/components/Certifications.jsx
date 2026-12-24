@@ -1,6 +1,6 @@
 const certifications = [
-  { name: "Data Analysis Internship Certificate", issuer: "Cognifyz Technologies", category: "INTERNSHIP" },
-  { name: "Data Science Internship Certificate", issuer: "Contriver", category: "INTERNSHIP" },
+  { name: "Data Analysis Internship Certificate", issuer: "Cognifyz Technologies", category: "INTERNSHIP", viewUrl: "/Sneha%20Cognifyz%20Internship.pdf" },
+  { name: "Data Science Internship Certificate", issuer: "Contriver", category: "INTERNSHIP", viewUrl: "/Contriver%20Internship%20Certificate.jpg" },
   { name: "Data Science for Beginners", issuer: "Board Infinity", category: "DATA SCIENCE" },
   { name: "Gen AI Certificate", issuer: "NASSCOM", category: "GENERATIVE AI" },
   { name: "Data Analytics Essentials", issuer: "Cisco Networking Academy", category: "DATA ANALYTICS" },
@@ -13,10 +13,11 @@ function Certifications() {
       <h2>Certifications & <span>Learning</span></h2>
       <div className="certifications-grid">
         {certifications.map((cert) => (
-          <div className="cert-card" key={cert.name}>
+          <article className="cert-card" key={cert.name}>
             <div className="cert-icon">✦</div><span className="cert-category">{cert.category}</span>
             <h3>{cert.name}</h3><p>{cert.issuer}</p>
-          </div>
+            {cert.viewUrl && <a className="cert-view-link" href={cert.viewUrl} target="_blank" rel="noopener noreferrer" aria-label={`View ${cert.name}`}>View Certificate ↗</a>}
+          </article>
         ))}
       </div>
     </section>
